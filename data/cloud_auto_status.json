@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026/12/09 17:41:52",
+  "checked_at": "2026/12/10 04:47:18",
   "data_updated": false,
   "loto7_updated": true,
-  "trained": false,
+  "trained": true,
   "old_round": 2161,
   "new_round": 2161,
-  "tip_formatted": "06 08 11 15 35 37",
+  "tip_formatted": "02 06 11 15 35 37",
   "model_path": "data/ai_trained_model.json",
-  "pool_exact": 4
+  "pool_exact": 5
 }
