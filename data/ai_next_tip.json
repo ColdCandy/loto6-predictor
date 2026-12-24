@@ -1,31 +1,43 @@
 {
-  "generated_at": "2026/12/24 13:14",
-  "based_on_round": 2165,
-  "based_on_date": "2026/12/21",
+  "generated_at": "2026/12/24 22:00",
+  "based_on_round": 2166,
+  "based_on_date": "2026/12/24",
   "latest_numbers": [
-    10,
-    17,
-    18,
-    24,
-    28,
-    41
+    11,
+    21,
+    22,
+    38,
+    41,
+    43
   ],
-  "latest_bonus": 31,
+  "latest_bonus": 39,
   "name": "AI検証済み本命（抽選前学習）",
   "numbers": [
     6,
+    10,
     15,
     21,
     35,
-    37,
-    42
+    37
   ],
-  "formatted": "06 15 21 35 37 42",
+  "formatted": "06 10 15 21 35 37",
   "confidence": 81.9,
   "confidence_label": "高い",
   "pool": [
     {
       "line_no": 1,
+      "numbers": [
+        6,
+        10,
+        15,
+        21,
+        35,
+        37
+      ],
+      "formatted": "06 10 15 21 35 37"
+    },
+    {
+      "line_no": 2,
       "numbers": [
         6,
         15,
@@ -37,7 +49,7 @@
       "formatted": "06 15 21 35 37 42"
     },
     {
-      "line_no": 2,
+      "line_no": 3,
       "numbers": [
         6,
         15,
@@ -49,79 +61,55 @@
       "formatted": "06 15 21 35 36 37"
     },
     {
-      "line_no": 3,
-      "numbers": [
-        6,
-        15,
-        35,
-        36,
-        37,
-        42
-      ],
-      "formatted": "06 15 35 36 37 42"
-    },
-    {
       "line_no": 4,
       "numbers": [
-        6,
+        10,
         15,
-        26,
+        21,
         35,
         37,
         42
       ],
-      "formatted": "06 15 26 35 37 42"
+      "formatted": "10 15 21 35 37 42"
     },
     {
       "line_no": 5,
       "numbers": [
         6,
+        10,
         15,
-        20,
-        21,
         35,
-        37
+        37,
+        42
       ],
-      "formatted": "06 15 20 21 35 37"
+      "formatted": "06 10 15 35 37 42"
     },
     {
       "line_no": 6,
       "numbers": [
         6,
+        10,
         15,
-        21,
-        26,
         35,
+        36,
         37
       ],
-      "formatted": "06 15 21 26 35 37"
+      "formatted": "06 10 15 35 36 37"
     },
     {
       "line_no": 7,
       "numbers": [
+        10,
         15,
         21,
-        26,
         35,
-        37,
-        42
+        36,
+        37
       ],
-      "formatted": "15 21 26 35 37 42"
+      "formatted": "10 15 21 35 36 37"
     },
     {
       "line_no": 8,
-      "numbers": [
-        6,
-        15,
-        27,
-        35,
-        37,
-        42
-      ],
-      "formatted": "06 15 27 35 37 42"
-    },
-    {
-      "line_no": 9,
       "numbers": [
         6,
         15,
@@ -133,40 +121,52 @@
       "formatted": "06 15 27 35 36 37"
     },
     {
-      "line_no": 10,
+      "line_no": 9,
       "numbers": [
         6,
         15,
-        20,
         35,
+        36,
         37,
         42
       ],
-      "formatted": "06 15 20 35 37 42"
+      "formatted": "06 15 35 36 37 42"
+    },
+    {
+      "line_no": 10,
+      "numbers": [
+        6,
+        10,
+        15,
+        27,
+        35,
+        37
+      ],
+      "formatted": "06 10 15 27 35 37"
     },
     {
       "line_no": 11,
       "numbers": [
         6,
+        10,
         15,
-        26,
+        23,
         35,
-        36,
         37
       ],
-      "formatted": "06 15 26 35 36 37"
+      "formatted": "06 10 15 23 35 37"
     },
     {
       "line_no": 12,
       "numbers": [
         6,
-        8,
         15,
+        23,
         35,
         37,
         42
       ],
-      "formatted": "06 08 15 35 37 42"
+      "formatted": "06 15 23 35 37 42"
     }
   ],
   "train_info": {
