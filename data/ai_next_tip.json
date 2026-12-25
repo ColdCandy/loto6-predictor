@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026/12/25 12:56",
+  "generated_at": "2026/12/25 21:54",
   "based_on_round": 2166,
   "based_on_date": "2026/12/24",
   "latest_numbers": [
@@ -13,55 +13,19 @@
   "latest_bonus": 39,
   "name": "AI検証済み本命（抽選前学習）",
   "numbers": [
-    6,
     10,
     15,
     21,
     35,
-    37
+    37,
+    42
   ],
-  "formatted": "06 10 15 21 35 37",
-  "confidence": 81.9,
+  "formatted": "10 15 21 35 37 42",
+  "confidence": 81.6,
   "confidence_label": "高い",
   "pool": [
     {
       "line_no": 1,
-      "numbers": [
-        6,
-        10,
-        15,
-        21,
-        35,
-        37
-      ],
-      "formatted": "06 10 15 21 35 37"
-    },
-    {
-      "line_no": 2,
-      "numbers": [
-        6,
-        15,
-        21,
-        35,
-        37,
-        42
-      ],
-      "formatted": "06 15 21 35 37 42"
-    },
-    {
-      "line_no": 3,
-      "numbers": [
-        6,
-        15,
-        21,
-        35,
-        36,
-        37
-      ],
-      "formatted": "06 15 21 35 36 37"
-    },
-    {
-      "line_no": 4,
       "numbers": [
         10,
         15,
@@ -73,31 +37,19 @@
       "formatted": "10 15 21 35 37 42"
     },
     {
-      "line_no": 5,
+      "line_no": 2,
       "numbers": [
-        6,
         10,
         15,
+        21,
+        23,
         35,
-        37,
         42
       ],
-      "formatted": "06 10 15 35 37 42"
+      "formatted": "10 15 21 23 35 42"
     },
     {
-      "line_no": 6,
-      "numbers": [
-        6,
-        10,
-        15,
-        35,
-        36,
-        37
-      ],
-      "formatted": "06 10 15 35 36 37"
-    },
-    {
-      "line_no": 7,
+      "line_no": 3,
       "numbers": [
         10,
         15,
@@ -109,78 +61,126 @@
       "formatted": "10 15 21 35 36 37"
     },
     {
+      "line_no": 4,
+      "numbers": [
+        10,
+        15,
+        21,
+        35,
+        37,
+        40
+      ],
+      "formatted": "10 15 21 35 37 40"
+    },
+    {
+      "line_no": 5,
+      "numbers": [
+        10,
+        15,
+        21,
+        23,
+        35,
+        40
+      ],
+      "formatted": "10 15 21 23 35 40"
+    },
+    {
+      "line_no": 6,
+      "numbers": [
+        10,
+        15,
+        23,
+        35,
+        37,
+        42
+      ],
+      "formatted": "10 15 23 35 37 42"
+    },
+    {
+      "line_no": 7,
+      "numbers": [
+        15,
+        21,
+        23,
+        35,
+        40,
+        42
+      ],
+      "formatted": "15 21 23 35 40 42"
+    },
+    {
       "line_no": 8,
       "numbers": [
-        6,
+        10,
         15,
-        27,
+        21,
+        23,
         35,
-        36,
-        37
+        36
       ],
-      "formatted": "06 15 27 35 36 37"
+      "formatted": "10 15 21 23 35 36"
     },
     {
       "line_no": 9,
       "numbers": [
-        6,
+        10,
         15,
+        21,
         35,
-        36,
-        37,
+        40,
         42
       ],
-      "formatted": "06 15 35 36 37 42"
+      "formatted": "10 15 21 35 40 42"
     },
     {
       "line_no": 10,
       "numbers": [
-        6,
         10,
         15,
-        27,
+        23,
         35,
+        36,
         37
       ],
-      "formatted": "06 10 15 27 35 37"
+      "formatted": "10 15 23 35 36 37"
     },
     {
       "line_no": 11,
       "numbers": [
-        6,
-        10,
         15,
+        21,
         23,
         35,
-        37
+        36,
+        42
       ],
-      "formatted": "06 10 15 23 35 37"
+      "formatted": "15 21 23 35 36 42"
     },
     {
       "line_no": 12,
       "numbers": [
-        6,
+        14,
         15,
-        23,
+        21,
         35,
         37,
         42
       ],
-      "formatted": "06 15 23 35 37 42"
+      "formatted": "14 15 21 35 37 42"
     }
   ],
   "train_info": {
-    "trained_at": "2026/12/22 13:56",
+    "trained_at": "2026/12/25 21:54",
     "test_rounds": 80,
     "pool_exact_in_train": 5,
-    "main_mean_in_train": 0.825,
+    "main_mean_in_train": 0.8,
     "main_hit4": 0,
-    "main_hit3": 0,
+    "main_hit3": 1,
     "top_k_containment": {
       "12": 0,
       "15": 0,
       "18": 1,
-      "22": 4,
+      "22": 5,
       "25": 5
     },
     "exact_cases": [
@@ -293,6 +293,6 @@
     "generations": 3,
     "top_k": 25
   },
-  "model_trained_at": "2026/12/22 13:56",
+  "model_trained_at": "2026/12/25 21:54",
   "disclaimer": "検証は過去データでの再現性です。未来の完全一致を保証しません。完全一致は「抽選前上位Kに当選6個が入った回」をプール列挙でカバーした実績です。"
 }

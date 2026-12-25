@@ -1,20 +1,20 @@
 {
-  "trained_at": "2026/12/22 13:56",
+  "trained_at": "2026/12/25 21:54",
   "test_rounds": 80,
   "generations_run": 3,
   "config": {
     "weights": {
-      "freq_all": 0.14618008655236797,
-      "freq_20": 0.12070053912883737,
-      "freq_50": 0.15389850555812823,
-      "freq_100": 0.08207920296433506,
-      "gap": 0.10259900370541883,
-      "gap_sweet": 0.12311880444650257,
-      "pair": 0.08207920296433506,
-      "recent_hit": 0.051299501852709414,
-      "transition": 0.13804515282736549
+      "freq_all": 0.1,
+      "freq_20": 0.2,
+      "freq_50": 0.15,
+      "freq_100": 0.08,
+      "gap": 0.1,
+      "gap_sweet": 0.12,
+      "pair": 0.08,
+      "recent_hit": 0.05,
+      "transition": 0.12
     },
-    "candidates": 14,
+    "candidates": 18,
     "pool_lines": 20,
     "top_k": 25
   },
@@ -23,40 +23,41 @@
     "test_rounds": 80,
     "config": {
       "weights": {
-        "freq_all": 0.14618008655236797,
-        "freq_20": 0.12070053912883737,
-        "freq_50": 0.15389850555812823,
-        "freq_100": 0.08207920296433506,
-        "gap": 0.10259900370541883,
-        "gap_sweet": 0.12311880444650257,
-        "pair": 0.08207920296433506,
-        "recent_hit": 0.051299501852709414,
-        "transition": 0.13804515282736549
+        "freq_all": 0.1,
+        "freq_20": 0.2,
+        "freq_50": 0.15,
+        "freq_100": 0.08,
+        "gap": 0.1,
+        "gap_sweet": 0.12,
+        "pair": 0.08,
+        "recent_hit": 0.05,
+        "transition": 0.12
       },
-      "candidates": 14,
+      "candidates": 18,
       "pool_lines": 20,
       "top_k": 25
     },
     "main_hits": {
-      "0": 27,
-      "1": 40,
-      "2": 13
+      "1": 41,
+      "0": 28,
+      "2": 10,
+      "3": 1
     },
-    "main_mean": 0.825,
+    "main_mean": 0.8,
     "main_exact": 0,
     "main_hit5": 0,
     "main_hit4": 0,
-    "main_hit3": 0,
-    "main_hit2": 13,
+    "main_hit3": 1,
+    "main_hit2": 10,
     "pool_exact": 5,
     "pool_lines": 20,
     "top_k": 25,
-    "cover_mean_in_topk": 3.638,
+    "cover_mean_in_topk": 3.612,
     "top_k_containment": {
       "12": 0,
       "15": 0,
       "18": 1,
-      "22": 4,
+      "22": 5,
       "25": 5
     },
     "exact_cases": [
@@ -168,16 +169,38 @@
     ],
     "near_cases": [
       {
+        "round": 2122,
+        "date": "2026/7/23",
+        "hits": 5,
+        "predicted": [
+          8,
+          5,
+          2,
+          6,
+          18,
+          43
+        ],
+        "actual": [
+          12,
+          15,
+          18,
+          21,
+          26,
+          32
+        ],
+        "main_hits": 1
+      },
+      {
         "round": 2123,
         "date": "2026/7/27",
         "hits": 4,
         "predicted": [
-          6,
           5,
-          2,
           8,
-          42,
-          43
+          6,
+          2,
+          43,
+          42
         ],
         "actual": [
           1,
@@ -194,12 +217,12 @@
         "date": "2026/7/30",
         "hits": 4,
         "predicted": [
-          6,
           5,
-          42,
+          6,
           8,
-          26,
-          18
+          1,
+          18,
+          26
         ],
         "actual": [
           6,
@@ -218,10 +241,10 @@
         "predicted": [
           5,
           8,
-          42,
-          6,
+          1,
+          2,
           35,
-          18
+          42
         ],
         "actual": [
           3,
@@ -239,10 +262,10 @@
         "hits": 5,
         "predicted": [
           8,
-          42,
-          37,
-          6,
           5,
+          42,
+          1,
+          37,
           2
         ],
         "actual": [
@@ -253,7 +276,7 @@
           37,
           42
         ],
-        "main_hits": 2
+        "main_hits": 1
       },
       {
         "round": 2128,
@@ -262,9 +285,9 @@
         "predicted": [
           37,
           8,
-          6,
-          42,
           2,
+          42,
+          6,
           18
         ],
         "actual": [
@@ -275,7 +298,7 @@
           35,
           38
         ],
-        "main_hits": 0
+        "main_hits": 1
       },
       {
         "round": 2129,
@@ -283,11 +306,11 @@
         "hits": 4,
         "predicted": [
           37,
-          6,
           8,
           2,
-          42,
-          18
+          6,
+          18,
+          42
         ],
         "actual": [
           2,
@@ -306,10 +329,10 @@
         "predicted": [
           37,
           42,
-          6,
           8,
+          1,
           2,
-          1
+          35
         ],
         "actual": [
           25,
@@ -326,12 +349,12 @@
         "date": "2026/9/3",
         "hits": 4,
         "predicted": [
-          37,
           35,
-          42,
-          6,
+          37,
+          43,
           2,
-          43
+          42,
+          18
         ],
         "actual": [
           5,
@@ -344,60 +367,38 @@
         "main_hits": 1
       },
       {
-        "round": 2138,
-        "date": "2026/9/17",
+        "round": 2140,
+        "date": "2026/9/24",
         "hits": 4,
         "predicted": [
-          37,
-          43,
           35,
+          37,
           6,
-          18,
-          2
-        ],
-        "actual": [
-          9,
-          16,
-          21,
           26,
-          38,
-          40
-        ],
-        "main_hits": 1
-      },
-      {
-        "round": 2139,
-        "date": "2026/9/21",
-        "hits": 4,
-        "predicted": [
           43,
-          37,
-          6,
-          35,
-          18,
-          2
+          25
         ],
         "actual": [
-          3,
-          6,
-          23,
-          34,
-          36,
-          43
+          4,
+          10,
+          11,
+          19,
+          21,
+          33
         ],
-        "main_hits": 2
+        "main_hits": 0
       },
       {
         "round": 2141,
         "date": "2026/9/28",
-        "hits": 4,
+        "hits": 5,
         "predicted": [
           35,
-          6,
-          37,
           43,
+          37,
+          6,
           26,
-          18
+          25
         ],
         "actual": [
           14,
@@ -410,46 +411,24 @@
         "main_hits": 1
       },
       {
-        "round": 2144,
-        "date": "2026/10/8",
+        "round": 2143,
+        "date": "2026/10/5",
         "hits": 4,
         "predicted": [
           37,
           35,
-          6,
-          21,
-          20,
-          26
-        ],
-        "actual": [
-          5,
-          6,
-          11,
-          25,
-          31,
-          32
-        ],
-        "main_hits": 1
-      },
-      {
-        "round": 2148,
-        "date": "2026/10/22",
-        "hits": 4,
-        "predicted": [
-          6,
           43,
-          37,
-          21,
-          35,
-          2
+          6,
+          25,
+          38
         ],
         "actual": [
-          6,
-          11,
-          14,
-          16,
+          1,
+          7,
+          8,
+          29,
           40,
-          42
+          43
         ],
         "main_hits": 1
       },
@@ -480,12 +459,12 @@
         "date": "2026/10/29",
         "hits": 5,
         "predicted": [
-          6,
           43,
+          6,
           37,
           21,
           35,
-          8
+          32
         ],
         "actual": [
           1,
@@ -517,7 +496,7 @@
           25,
           37
         ],
-        "main_hits": 1
+        "main_hits": 2
       },
       {
         "round": 2154,
@@ -525,11 +504,11 @@
         "hits": 5,
         "predicted": [
           6,
-          43,
           37,
+          43,
+          11,
           2,
-          36,
-          19
+          8
         ],
         "actual": [
           5,
@@ -542,15 +521,37 @@
         "main_hits": 1
       },
       {
+        "round": 2155,
+        "date": "2026/11/16",
+        "hits": 4,
+        "predicted": [
+          6,
+          37,
+          11,
+          43,
+          2,
+          36
+        ],
+        "actual": [
+          4,
+          9,
+          15,
+          29,
+          35,
+          40
+        ],
+        "main_hits": 0
+      },
+      {
         "round": 2156,
         "date": "2026/11/19",
-        "hits": 5,
+        "hits": 4,
         "predicted": [
           6,
           37,
           2,
-          43,
           8,
+          11,
           15
         ],
         "actual": [
@@ -571,9 +572,9 @@
           6,
           37,
           35,
-          2,
+          11,
           15,
-          11
+          2
         ],
         "actual": [
           5,
@@ -608,40 +609,9 @@
         "main_hits": 1
       }
     ],
-    "objective": 5652.325,
+    "objective": 5653.3,
     "random_baseline_mean": 0.837,
     "details_tail": [
-      {
-        "round_num": 2151,
-        "date": "2026/11/2",
-        "predicted": [
-          2,
-          6,
-          21,
-          26,
-          37,
-          43
-        ],
-        "actual": [
-          4,
-          9,
-          11,
-          23,
-          24,
-          37
-        ],
-        "hits": 1,
-        "exact": false,
-        "best_line_hits": 3,
-        "best_line": [
-          6,
-          37,
-          43,
-          21,
-          8,
-          5
-        ]
-      },
       {
         "round_num": 2152,
         "date": "2026/11/5",
@@ -663,14 +633,14 @@
         ],
         "hits": 0,
         "exact": false,
-        "best_line_hits": 3,
+        "best_line_hits": 2,
         "best_line": [
           6,
           43,
           2,
           8,
-          21,
-          35
+          37,
+          19
         ]
       },
       {
@@ -678,8 +648,8 @@
         "date": "2026/11/9",
         "predicted": [
           2,
-          5,
           6,
+          11,
           37,
           38,
           43
@@ -692,7 +662,7 @@
           25,
           37
         ],
-        "hits": 1,
+        "hits": 2,
         "exact": false,
         "best_line_hits": 6,
         "best_line": [
@@ -708,8 +678,8 @@
         "round_num": 2154,
         "date": "2026/11/12",
         "predicted": [
-          2,
           6,
+          11,
           15,
           36,
           37,
@@ -728,11 +698,11 @@
         "best_line_hits": 5,
         "best_line": [
           6,
-          43,
           37,
+          43,
+          11,
           2,
-          36,
-          19
+          8
         ]
       },
       {
@@ -741,7 +711,7 @@
         "predicted": [
           2,
           6,
-          16,
+          11,
           36,
           37,
           43
@@ -756,14 +726,14 @@
         ],
         "hits": 0,
         "exact": false,
-        "best_line_hits": 3,
+        "best_line_hits": 4,
         "best_line": [
           6,
           37,
+          11,
           43,
           2,
-          36,
-          8
+          36
         ]
       },
       {
@@ -772,8 +742,8 @@
         "predicted": [
           2,
           6,
+          8,
           15,
-          36,
           37,
           43
         ],
@@ -787,13 +757,13 @@
         ],
         "hits": 0,
         "exact": false,
-        "best_line_hits": 5,
+        "best_line_hits": 4,
         "best_line": [
           6,
           37,
           2,
-          43,
           8,
+          11,
           15
         ]
       },
@@ -803,10 +773,10 @@
         "predicted": [
           2,
           6,
+          11,
           15,
-          21,
-          37,
-          38
+          36,
+          37
         ],
         "actual": [
           13,
@@ -816,7 +786,7 @@
           38,
           39
         ],
-        "hits": 1,
+        "hits": 0,
         "exact": false,
         "best_line_hits": 3,
         "best_line": [
@@ -825,7 +795,7 @@
           2,
           15,
           35,
-          36
+          11
         ]
       },
       {
@@ -834,8 +804,8 @@
         "predicted": [
           2,
           6,
+          11,
           15,
-          21,
           35,
           37
         ],
@@ -854,9 +824,9 @@
           6,
           37,
           35,
-          2,
+          11,
           15,
-          11
+          2
         ]
       },
       {
@@ -865,10 +835,10 @@
         "predicted": [
           2,
           6,
-          21,
+          11,
+          15,
           35,
-          37,
-          38
+          37
         ],
         "actual": [
           24,
@@ -882,12 +852,12 @@
         "exact": false,
         "best_line_hits": 3,
         "best_line": [
-          6,
           37,
+          6,
           35,
+          11,
           2,
-          21,
-          11
+          15
         ]
       },
       {
@@ -896,8 +866,8 @@
         "predicted": [
           2,
           6,
+          11,
           15,
-          21,
           35,
           37
         ],
@@ -911,12 +881,12 @@
         ],
         "hits": 1,
         "exact": false,
-        "best_line_hits": 2,
+        "best_line_hits": 3,
         "best_line": [
           37,
           35,
-          6,
           15,
+          6,
           11,
           2
         ]
@@ -927,10 +897,10 @@
         "predicted": [
           2,
           6,
+          11,
           15,
-          21,
-          37,
-          42
+          35,
+          37
         ],
         "actual": [
           3,
@@ -940,16 +910,16 @@
           40,
           41
         ],
-        "hits": 1,
+        "hits": 0,
         "exact": false,
-        "best_line_hits": 1,
+        "best_line_hits": 2,
         "best_line": [
-          2,
-          6,
-          15,
-          21,
           37,
-          42
+          15,
+          11,
+          6,
+          8,
+          2
         ]
       },
       {
@@ -958,10 +928,10 @@
         "predicted": [
           2,
           6,
+          11,
           15,
           35,
-          37,
-          42
+          37
         ],
         "actual": [
           3,
@@ -977,9 +947,9 @@
         "best_line": [
           35,
           37,
-          6,
           15,
-          2,
+          6,
+          11,
           8
         ]
       },
@@ -987,8 +957,8 @@
         "round_num": 2163,
         "date": "2026/12/14",
         "predicted": [
-          2,
           6,
+          11,
           15,
           35,
           37,
@@ -1019,11 +989,11 @@
         "date": "2026/12/17",
         "predicted": [
           6,
+          11,
           15,
-          21,
+          24,
           35,
-          37,
-          42
+          37
         ],
         "actual": [
           1,
@@ -1039,10 +1009,10 @@
         "best_line": [
           35,
           37,
-          6,
           15,
-          8,
-          11
+          6,
+          11,
+          23
         ]
       },
       {
@@ -1068,12 +1038,43 @@
         "exact": false,
         "best_line_hits": 2,
         "best_line": [
-          37,
           15,
-          6,
+          37,
           35,
           21,
+          6,
           42
+        ]
+      },
+      {
+        "round_num": 2166,
+        "date": "2026/12/24",
+        "predicted": [
+          6,
+          15,
+          21,
+          35,
+          37,
+          42
+        ],
+        "actual": [
+          11,
+          21,
+          22,
+          38,
+          41,
+          43
+        ],
+        "hits": 1,
+        "exact": false,
+        "best_line_hits": 3,
+        "best_line": [
+          35,
+          15,
+          37,
+          21,
+          36,
+          40
         ]
       }
     ]
@@ -1081,36 +1082,36 @@
   "history": [
     {
       "generation": 1,
-      "objective": 5652.312,
+      "objective": 5649.3,
       "pool_exact": 5,
-      "cover_mean": 3.638,
+      "cover_mean": 3.612,
       "contain_18": 1,
-      "contain_22": 4,
-      "main_mean": 0.812,
+      "contain_22": 5,
+      "main_mean": 0.8,
       "main_hit4": 0,
       "main_hit3": 0,
       "main_exact": 0
     },
     {
       "generation": 2,
-      "objective": 5652.312,
+      "objective": 5649.3,
       "pool_exact": 5,
-      "cover_mean": 3.638,
+      "cover_mean": 3.612,
       "contain_18": 1,
-      "contain_22": 4,
-      "main_mean": 0.812,
+      "contain_22": 5,
+      "main_mean": 0.8,
       "main_hit4": 0,
       "main_hit3": 0,
       "main_exact": 0
     },
     {
       "generation": 3,
-      "objective": 5652.312,
+      "objective": 5649.3,
       "pool_exact": 5,
-      "cover_mean": 3.638,
+      "cover_mean": 3.612,
       "contain_18": 1,
-      "contain_22": 4,
-      "main_mean": 0.812,
+      "contain_22": 5,
+      "main_mean": 0.8,
       "main_hit4": 0,
       "main_hit3": 0,
       "main_exact": 0
